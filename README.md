@@ -2,11 +2,6 @@
 
 輸入各來源數值，即時計算**現有大傷**與**改版後大傷**的單頁計算表。
 
-## 使用方式
-
-直接開啟 `index.html` 即可使用，不需要伺服器、不需要安裝任何東西。
-也可以放到 GitHub Pages：repo 的 Settings → Pages → Source 選 `main` 分支根目錄，
-之後就能用 `https://<帳號>.github.io/MAXDAMEGE/` 開啟。
 
 ## 功能
 
